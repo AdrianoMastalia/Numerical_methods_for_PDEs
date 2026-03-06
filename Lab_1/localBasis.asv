@@ -1,0 +1,6 @@
+function [BasisCoefA] = localBasis(Nelem,xcoord,elem)
+BasisCoefA = zeros(2,Nelem);
+for i = 1:1:Nelem
+    BasisCoefA(1,i) = -1/(xcoord(elem(2,i))-xcoord(elem(1,i)));
+    BasisCoefA(2)
+end

@@ -1,0 +1,16 @@
+function [Nodes, NDir, xcoord, elem, DirNod, DirVal, Diff, source, ureal] = input_data(a, b, Nelem)
+
+    Nodes = Nelem + 1;
+    NDir = 2;
+    xcoord = linspace(a,b,Nelem+1); %xcoord contains the coordinates of each element
+
+    elem = [1:Nodes-1;2:Nodes];
+
+    DirNod = zeros(1,NDir); 
+    DirNod(1) = 1;
+    DirNod(2) = Nelem + 1;
+    DirVal = zeros(1,NDir);
+    Diff = ones(1,Nelem);
+    source = @(x) pi.^2.*sin(pi.*x);
+    ureal = @(x) sin(pi.*x);
+end

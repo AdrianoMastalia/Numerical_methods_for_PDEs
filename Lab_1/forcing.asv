@@ -1,0 +1,4 @@
+function [rhs] = forcing(Nodes, Nelem, xcoord, elem, ffunc)
+for i =1:1:Nelem
+    rhs(i) = (xcoord(Nelem(2,i))-xcoord(Nelem(1,i)))*0.5*(ffunc(xcoord()))
+
