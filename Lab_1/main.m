@@ -4,7 +4,7 @@ function main()
     a = 0; b = 1; 
 
     % This is the number of refinements of the mesh
-    N_refinements = 8;
+    N_refinements = 5;
 
     %These vectors only keep track of the values of h and associated error
     h_values = zeros(N_refinements, 1);
@@ -26,7 +26,7 @@ function main()
         [stiffMat, rhs] = imposeBC(NDir, DirNod, DirVal, stiffMat, rhs);
         
         %Solve the system we have constructed using FEM method
-        uh = stiffMat \ rhs; 
+        uh = stiffMat \ rhs;
         
         %Here, we assume the mesh is uniform.
         h_values(r) = (b-a)/Nelem;
@@ -34,30 +34,37 @@ function main()
         
         %This part is not needed, only to plot also the approximation and 
         %the solution on the points of the final refinement of the mesh.
-        if r == N_refinements
-
-            figure; 
-            hold on; 
-            grid on;
-    
-            plot(xcoord, uh, 'ro-', 'DisplayName', 'Solution FEM', 'LineWidth', 1.5);
-  
-            u_esatta_punti = ureal(xcoord); 
-            plot(xcoord, u_esatta_punti, 'b--', 'DisplayName', 'Exact Solution (u)', 'LineWidth', 1.5);
-    
-            xlabel('x'); ylabel('u(x)');
-            title(['Comparison of solutions - Number of elements = ', num2str(Nelem)]);
-            legend('show', 'Location', 'best');
-        end
-        
-        fprintf('Refinement %d: h = %f, Error = %e\n', r, h_values(r), err_values(r));
+    %     if r == N_refinements
+    % 
+    %         figure; 
+    %         hold on; 
+    %         grid on;
+    % 
+    %         plot(xcoord, uh, 'ro-', 'DisplayName', 'Solution FEM', 'LineWidth', 1.5);
+    % 
+    %         u_esatta_punti = ureal(xcoord); 
+    %         plot(xcoord, u_esatta_punti, 'b--', 'DisplayName', 'Exact Solution (u)', 'LineWidth', 1.5);
+    % 
+    %         xlabel('x'); ylabel('u(x)');
+    %         title(['Comparison of solutions - Number of elements = ', num2str(Nelem)]);
+    %         legend('show', 'Location', 'best');
+    %     end
+    % 
+    %     fprintf('Refinement %d: h = %f, Error = %e\n', r, h_values(r), err_values(r));
     end
+
+    % Fitting the errors and the values of h using polyfit and polyval
+
+    c = polyfit(log(h_values),log(err_values),1);
+    fprintf('Slope of the line: %d', c(1));
+    y = polyval(c, linspace(a,b,Nelem+1));
     
-    %Here, we plot the error with respect to the parameter h
     figure;
-    loglog(h_values, err_values, '-*b', 'LineWidth', 2);
+    plot(linspace(a,b,Nelem+1),y, '-*b', 'LineWidth', 2);
     grid on;
     xlabel('Mesh Parameter'); ylabel('L2 Error');
-    title('Comparison of error with increments h');
+    title('Comparison of error with increments: ');
+    
+
 
 end

@@ -1,0 +1,489 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.4.24)  8 MAY 2026 20:39
+entering extended mode
+ restricted \write18 enabled.
+ %&-line parsing enabled.
+**./main.tex
+(main.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2025-12-24>
+(C:\Users\adria\AppData\Local\Programs\MiKTeX\tex/latex/base\article.cls
+Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+(C:\Users\adria\AppData\Local\Programs\MiKTeX\tex/latex/base\size10.clo
+File: size10.clo 2025/01/22 v1.4n Standard LaTeX file (size option)
+)
+\c@part=\count275
+\c@section=\count276
+\c@subsection=\count277
+\c@subsubsection=\count278
+\c@paragraph=\count279
+\c@subparagraph=\count280
+\c@figure=\count281
+\c@table=\count282
+\abovecaptionskip=\skip49
+\belowcaptionskip=\skip50
+\bibindent=\dimen148
+)
+(C:\Users\adria\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.sty
+Package: graphicx 2024/12/31 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
+
+(C:\Users\adria\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty
+Package: keyval 2022/05/29 v1.15 key=value parser (DPC)
+\KV@toks@=\toks17
+)
+(C:\Users\adria\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.sty
+Package: graphics 2024/08/06 v1.4g Standard LaTeX Graphics (DPC,SPQR)
+
+(C:\Users\adria\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty
+Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
+)
+(C:\Users\adria\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphics.c
+fg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: pdftex.def on input line 106.
+
+(C:\Users\adria\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\pdftex.def
+File: pdftex.def 2025/09/29 v1.2d Graphics/color driver for pdftex
+))
+\Gin@req@height=\dimen149
+\Gin@req@width=\dimen150
+) (C:\Users\adria\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsmath.sty
+Package: amsmath 2025/07/09 v2.17z AMS math features
+\@mathmargin=\skip51
+For additional information on amsmath, use the `?' option.
+(C:\Users\adria\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amstext.sty
+Package: amstext 2024/11/17 v2.01 AMS text
+
+(C:\Users\adria\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsgen.sty
+File: amsgen.sty 1999/11/30 v2.0 generic functions
+\@emptytoks=\toks18
+\ex@=\dimen151
+))
+(C:\Users\adria\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsbsy.sty
+Package: amsbsy 1999/11/29 v1.2d Bold Symbols
+\pmbraise@=\dimen152
+)
+(C:\Users\adria\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsopn.sty
+Package: amsopn 2022/04/08 v2.04 operator names
+)
+\inf@bad=\count283
+LaTeX Info: Redefining \frac on input line 233.
+\uproot@=\count284
+\leftroot@=\count285
+LaTeX Info: Redefining \overline on input line 398.
+LaTeX Info: Redefining \colon on input line 409.
+\classnum@=\count286
+\DOTSCASE@=\count287
+LaTeX Info: Redefining \ldots on input line 495.
+LaTeX Info: Redefining \dots on input line 498.
+LaTeX Info: Redefining \cdots on input line 619.
+\Mathstrutbox@=\box53
+\strutbox@=\box54
+LaTeX Info: Redefining \big on input line 721.
+LaTeX Info: Redefining \Big on input line 722.
+LaTeX Info: Redefining \bigg on input line 723.
+LaTeX Info: Redefining \Bigg on input line 724.
+\big@size=\dimen153
+LaTeX Font Info:    Redeclaring font encoding OML on input line 742.
+LaTeX Font Info:    Redeclaring font encoding OMS on input line 743.
+\macc@depth=\count288
+LaTeX Info: Redefining \bmod on input line 904.
+LaTeX Info: Redefining \pmod on input line 909.
+LaTeX Info: Redefining \smash on input line 939.
+LaTeX Info: Redefining \relbar on input line 969.
+LaTeX Info: Redefining \Relbar on input line 970.
+\c@MaxMatrixCols=\count289
+\dotsspace@=\muskip17
+\c@parentequation=\count290
+\dspbrk@lvl=\count291
+\tag@help=\toks19
+\row@=\count292
+\column@=\count293
+\maxfields@=\count294
+\andhelp@=\toks20
+\eqnshift@=\dimen154
+\alignsep@=\dimen155
+\tagshift@=\dimen156
+\tagwidth@=\dimen157
+\totwidth@=\dimen158
+\lineht@=\dimen159
+\@envbody=\toks21
+\multlinegap=\skip52
+\multlinetaggap=\skip53
+\mathdisplay@stack=\toks22
+LaTeX Info: Redefining \[ on input line 2950.
+LaTeX Info: Redefining \] on input line 2951.
+)
+(C:\Users\adria\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amssymb.sty
+Package: amssymb 2013/01/14 v3.01 AMS font symbols
+
+(C:\Users\adria\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amsfonts.sty
+Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
+\symAMSa=\mathgroup4
+\symAMSb=\mathgroup5
+LaTeX Font Info:    Redeclaring math symbol \hbar on input line 98.
+LaTeX Font Info:    Overwriting math alphabet `\mathfrak' in version `bold'
+(Font)                  U/euf/m/n --> U/euf/b/n on input line 106.
+)) (C:\Users\adria\AppData\Local\Programs\MiKTeX\tex/latex/caption\subcaption.s
+ty
+Package: subcaption 2023/07/28 v1.6b Sub-captions (AR)
+(C:\Users\adria\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption.sty
+Package: caption 2023/08/05 v3.6o Customizing captions (AR)
+
+(C:\Users\adria\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption3.sty
+Package: caption3 2023/07/31 v2.4d caption3 kernel (AR)
+\caption@tempdima=\dimen160
+\captionmargin=\dimen161
+\caption@leftmargin=\dimen162
+\caption@rightmargin=\dimen163
+\caption@width=\dimen164
+\caption@indent=\dimen165
+\caption@parindent=\dimen166
+\caption@hangindent=\dimen167
+Package caption Info: Standard document class detected.
+)
+\c@caption@flags=\count295
+\c@continuedfloat=\count296
+)
+Package caption Info: New subtype `subfigure' on input line 238.
+\c@subfigure=\count297
+Package caption Info: New subtype `subtable' on input line 238.
+\c@subtable=\count298
+) (C:\Users\adria\AppData\Local\Programs\MiKTeX\tex/latex/titling\titling.sty
+Package: titling 2009/09/04 v2.1d maketitle typesetting
+\thanksmarkwidth=\skip54
+\thanksmargin=\skip55
+\droptitle=\skip56
+)
+(C:\Users\adria\AppData\Local\Programs\MiKTeX\tex/latex/algorithms\algorithm.st
+y
+Package: algorithm 2009/08/24 v0.1 Document Style `algorithm' - floating enviro
+nment
+ (C:\Users\adria\AppData\Local\Programs\MiKTeX\tex/latex/float\float.sty
+Package: float 2001/11/08 v1.3d Float enhancements (AL)
+\c@float@type=\count299
+\float@exts=\toks23
+\float@box=\box55
+\@float@everytoks=\toks24
+\@floatcapt=\box56
+)
+(C:\Users\adria\AppData\Local\Programs\MiKTeX\tex/latex/base\ifthen.sty
+Package: ifthen 2024/03/16 v1.1e Standard LaTeX ifthen package (DPC)
+)
+\@float@every@algorithm=\toks25
+\c@algorithm=\count300
+)
+(C:\Users\adria\AppData\Local\Programs\MiKTeX\tex/latex/comment\comment.sty
+\CommentStream=\write3
+
+Excluding comment 'comment')
+(C:\Users\adria\AppData\Local\Programs\MiKTeX\tex/latex/booktabs\booktabs.sty
+Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
+\heavyrulewidth=\dimen168
+\lightrulewidth=\dimen169
+\cmidrulewidth=\dimen170
+\belowrulesep=\dimen171
+\belowbottomsep=\dimen172
+\aboverulesep=\dimen173
+\abovetopsep=\dimen174
+\cmidrulesep=\dimen175
+\cmidrulekern=\dimen176
+\defaultaddspace=\dimen177
+\@cmidla=\count301
+\@cmidlb=\count302
+\@aboverulesep=\dimen178
+\@belowrulesep=\dimen179
+\@thisruleclass=\count303
+\@lastruleclass=\count304
+\@thisrulewidth=\dimen180
+)
+(C:\Users\adria\AppData\Local\Programs\MiKTeX\tex/latex/algorithmicx\algpseudoc
+ode.sty
+Package: algpseudocode 
+
+(C:\Users\adria\AppData\Local\Programs\MiKTeX\tex/latex/algorithmicx\algorithmi
+cx.sty
+Package: algorithmicx 2005/04/27 v1.2 Algorithmicx
+
+Document Style algorithmicx 1.2 - a greatly improved `algorithmic' style
+\c@ALG@line=\count305
+\c@ALG@rem=\count306
+\c@ALG@nested=\count307
+\ALG@tlm=\skip57
+\ALG@thistlm=\skip58
+\c@ALG@Lnr=\count308
+\c@ALG@blocknr=\count309
+\c@ALG@storecount=\count310
+\c@ALG@tmpcounter=\count311
+\ALG@tmplength=\skip59
+)
+Document Style - pseudocode environments for use with the `algorithmicx' style
+)
+(C:\Users\adria\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-pdf
+tex.def
+File: l3backend-pdftex.def 2025-10-09 L3 backend support: PDF output (pdfTeX)
+\l__color_backend_stack_int=\count312
+) (main.aux)
+\openout1 = `main.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 16.
+LaTeX Font Info:    ... okay on input line 16.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 16.
+LaTeX Font Info:    ... okay on input line 16.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 16.
+LaTeX Font Info:    ... okay on input line 16.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 16.
+LaTeX Font Info:    ... okay on input line 16.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 16.
+LaTeX Font Info:    ... okay on input line 16.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 16.
+LaTeX Font Info:    ... okay on input line 16.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 16.
+LaTeX Font Info:    ... okay on input line 16.
+
+(C:\Users\adria\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.mk
+ii
+[Loading MPS to PDF converter (version 2006.09.02).]
+\scratchcounter=\count313
+\scratchdimen=\dimen181
+\scratchbox=\box57
+\nofMPsegments=\count314
+\nofMParguments=\count315
+\everyMPshowfont=\toks26
+\MPscratchCnt=\count316
+\MPscratchDim=\dimen182
+\MPnumerator=\count317
+\makeMPintoPDFobject=\count318
+\everyMPtoPDFconversion=\toks27
+)
+(C:\Users\adria\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-b
+ase.sty
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
+85.
+
+(C:\Users\adria\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.c
+fg
+File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
+))
+Package caption Info: Begin \AtBeginDocument code.
+Package caption Info: float package is loaded.
+Package caption Info: End \AtBeginDocument code.
+ Excluding 'comment' comment.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 358
+.
+
+(C:\Users\adria\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd
+File: umsa.fd 2013/01/14 v3.01 AMS symbols A
+)
+LaTeX Font Info:    Trying to load font information for U+msb on input line 358
+.
+
+(C:\Users\adria\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd
+File: umsb.fd 2013/01/14 v3.01 AMS symbols B
+)
+
+LaTeX Warning: Reference `Stiffmat' on page 1 undefined on input line 392.
+
+
+LaTeX Warning: Reference `Stiffmat' on page 1 undefined on input line 396.
+
+[1
+
+{C:/Users/adria/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}] [2]
+<D=1_cd.png, id=20, 1108.57018pt x 661.61464pt>
+File: D=1_cd.png Graphic file (type png)
+<use D=1_cd.png>
+Package pdftex.def Info: D=1_cd.png  used on input line 461.
+(pdftex.def)             Requested size: 155.24895pt x 92.6557pt.
+<D=0.5_cd.png, id=22, 1126.63768pt x 672.79929pt>
+File: D=0.5_cd.png Graphic file (type png)
+<use D=0.5_cd.png>
+Package pdftex.def Info: D=0.5_cd.png  used on input line 466.
+(pdftex.def)             Requested size: 155.24895pt x 92.70267pt.
+<D=0.25_cd.png, id=23, 1145.56554pt x 662.475pt>
+File: D=0.25_cd.png Graphic file (type png)
+<use D=0.25_cd.png>
+Package pdftex.def Info: D=0.25_cd.png  used on input line 474.
+(pdftex.def)             Requested size: 155.24895pt x 89.77396pt.
+<D=0.125_cd.png, id=24, 1096.52518pt x 650.43pt>
+File: D=0.125_cd.png Graphic file (type png)
+<use D=0.125_cd.png>
+Package pdftex.def Info: D=0.125_cd.png  used on input line 479.
+(pdftex.def)             Requested size: 155.24895pt x 92.08182pt.
+<D=0.0625_cd.png, id=25, 1132.23pt x 668.92767pt>
+File: D=0.0625_cd.png Graphic file (type png)
+<use D=0.0625_cd.png>
+Package pdftex.def Info: D=0.0625_cd.png  used on input line 487.
+(pdftex.def)             Requested size: 155.24895pt x 91.72011pt.
+<D=0.0325_cd.png, id=26, 1114.1625pt x 650.86018pt>
+File: D=0.0325_cd.png Graphic file (type png)
+<use D=0.0325_cd.png>
+Package pdftex.def Info: D=0.0325_cd.png  used on input line 492.
+(pdftex.def)             Requested size: 155.24895pt x 90.68282pt.
+<D=0.0156_dc.png, id=27, 1129.64893pt x 668.92767pt>
+File: D=0.0156_dc.png Graphic file (type png)
+<use D=0.0156_dc.png>
+Package pdftex.def Info: D=0.0156_dc.png  used on input line 500.
+(pdftex.def)             Requested size: 155.24895pt x 91.92424pt.
+<D=0.007_dc.png, id=28, 1123.19624pt x 665.91643pt>
+File: D=0.007_dc.png Graphic file (type png)
+<use D=0.007_dc.png>
+Package pdftex.def Info: D=0.007_dc.png  used on input line 505.
+(pdftex.def)             Requested size: 155.24895pt x 92.03882pt.
+<D=0.003_cd.png, id=29, 1117.60393pt x 664.6259pt>
+File: D=0.003_cd.png Graphic file (type png)
+<use D=0.003_cd.png>
+Package pdftex.def Info: D=0.003_cd.png  used on input line 513.
+(pdftex.def)             Requested size: 155.24895pt x 92.3168pt.
+<D=0.001_cd.png, id=30, 1100.39679pt x 661.61464pt>
+File: D=0.001_cd.png Graphic file (type png)
+<use D=0.001_cd.png>
+Package pdftex.def Info: D=0.001_cd.png  used on input line 518.
+(pdftex.def)             Requested size: 155.24895pt x 93.3422pt.
+
+
+LaTeX Warning: Float too large for page by 69.02922pt on input line 524.
+
+[3] [4 <./D=1_cd.png> <./D=0.5_cd.png> <./D=0.25_cd.png> <./D=0.125_cd.png> <./
+D=0.0625_cd.png> <./D=0.0325_cd.png> <./D=0.0156_dc.png> <./D=0.007_dc.png> <./
+D=0.003_cd.png> <./D=0.001_cd.png>]
+<D=0.001_stab_1.png, id=51, 1119.32465pt x 678.8218pt>
+File: D=0.001_stab_1.png Graphic file (type png)
+<use D=0.001_stab_1.png>
+Package pdftex.def Info: D=0.001_stab_1.png  used on input line 537.
+(pdftex.def)             Requested size: 155.24895pt x 94.14362pt.
+<D=0.001_stab_2.png, id=52, 1147.28625pt x 698.61pt>
+File: D=0.001_stab_2.png Graphic file (type png)
+<use D=0.001_stab_2.png>
+Package pdftex.def Info: D=0.001_stab_2.png  used on input line 542.
+(pdftex.def)             Requested size: 155.24895pt x 94.53214pt.
+<D=0.001_stab_3.png, id=53, 1112.44179pt x 702.91179pt>
+File: D=0.001_stab_3.png Graphic file (type png)
+<use D=0.001_stab_3.png>
+Package pdftex.def Info: D=0.001_stab_3.png  used on input line 549.
+(pdftex.def)             Requested size: 155.24895pt x 98.09593pt.
+<D=0.001_stab_4.png, id=54, 1160.62178pt x 690.00642pt>
+File: D=0.001_stab_4.png Graphic file (type png)
+<use D=0.001_stab_4.png>
+Package pdftex.def Info: D=0.001_stab_4.png  used on input line 554.
+(pdftex.def)             Requested size: 155.24895pt x 92.29402pt.
+<D=0.001_stab_5.png, id=55, 1108.57018pt x 683.55376pt>
+File: D=0.001_stab_5.png Graphic file (type png)
+<use D=0.001_stab_5.png>
+Package pdftex.def Info: D=0.001_stab_5.png  used on input line 561.
+(pdftex.def)             Requested size: 155.24895pt x 95.72816pt.
+<D=0.001_stab_6.png, id=56, 1115.45303pt x 685.70464pt>
+File: D=0.001_stab_6.png Graphic file (type png)
+<use D=0.001_stab_6.png>
+Package pdftex.def Info: D=0.001_stab_6.png  used on input line 566.
+(pdftex.def)             Requested size: 155.24895pt x 95.43298pt.
+<D=0.001_stab_7.png, id=57, 1129.64893pt x 694.73839pt>
+File: D=0.001_stab_7.png Graphic file (type png)
+<use D=0.001_stab_7.png>
+Package pdftex.def Info: D=0.001_stab_7.png  used on input line 579.
+(pdftex.def)             Requested size: 155.24895pt x 95.47116pt.
+<D=0.001_stab_8.png, id=58, 1126.2075pt x 688.7159pt>
+File: D=0.001_stab_8.png Graphic file (type png)
+<use D=0.001_stab_8.png>
+Package pdftex.def Info: D=0.001_stab_8.png  used on input line 584.
+(pdftex.def)             Requested size: 155.24895pt x 94.9378pt.
+ [5 <./D=0.001_stab_1.png> <./D=0.001_stab_2.png> <./D=0.001_stab_3.png> <./D=0
+.001_stab_4.png> <./D=0.001_stab_5.png> <./D=0.001_stab_6.png>]
+<D=0.01_stab_2.png, id=69, 1110.2909pt x 677.53125pt>
+File: D=0.01_stab_2.png Graphic file (type png)
+<use D=0.01_stab_2.png>
+Package pdftex.def Info: D=0.01_stab_2.png  used on input line 597.
+(pdftex.def)             Requested size: 155.24895pt x 94.72966pt.
+<D=0.01_stab_1.png, id=70, 1109.43054pt x 668.92767pt>
+File: D=0.01_stab_1.png Graphic file (type png)
+<use D=0.01_stab_1.png>
+Package pdftex.def Info: D=0.01_stab_1.png  used on input line 602.
+(pdftex.def)             Requested size: 155.24895pt x 93.59819pt.
+<D=0.01_stab_3.png, id=71, 1121.47554pt x 672.79929pt>
+File: D=0.01_stab_3.png Graphic file (type png)
+<use D=0.01_stab_3.png>
+Package pdftex.def Info: D=0.01_stab_3.png  used on input line 609.
+(pdftex.def)             Requested size: 155.24895pt x 93.13385pt.
+<D=0.01_stab_4.png, id=72, 1112.44179pt x 690.00642pt>
+File: D=0.01_stab_4.png Graphic file (type png)
+<use D=0.01_stab_4.png>
+Package pdftex.def Info: D=0.01_stab_4.png  used on input line 614.
+(pdftex.def)             Requested size: 155.24895pt x 96.2949pt.
+ [6 <./D=0.001_stab_7.png> <./D=0.001_stab_8.png> <./D=0.01_stab_2.png> <./D=0.
+01_stab_1.png> <./D=0.01_stab_3.png> <./D=0.01_stab_4.png>]
+<D=0.01_stab_5.png, id=82, 1098.2459pt x 692.5875pt>
+File: D=0.01_stab_5.png Graphic file (type png)
+<use D=0.01_stab_5.png>
+Package pdftex.def Info: D=0.01_stab_5.png  used on input line 625.
+(pdftex.def)             Requested size: 155.24895pt x 97.90213pt.
+<D=0.01_stab_6.png, id=83, 1139.54303pt x 686.99518pt>
+File: D=0.01_stab_6.png Graphic file (type png)
+<use D=0.01_stab_6.png>
+Package pdftex.def Info: D=0.01_stab_6.png  used on input line 630.
+(pdftex.def)             Requested size: 155.24895pt x 93.58943pt.
+<D=0.1_stab_1.png, id=84, 1105.12875pt x 685.70464pt>
+File: D=0.1_stab_1.png Graphic file (type png)
+<use D=0.1_stab_1.png>
+Package pdftex.def Info: D=0.1_stab_1.png  used on input line 637.
+(pdftex.def)             Requested size: 155.24895pt x 96.32234pt.
+<D=0.1_stab_2.png, id=85, 1102.54768pt x 688.7159pt>
+File: D=0.1_stab_2.png Graphic file (type png)
+<use D=0.1_stab_2.png>
+Package pdftex.def Info: D=0.1_stab_2.png  used on input line 642.
+(pdftex.def)             Requested size: 155.24895pt x 96.97653pt.
+<D=1_stab_1.png, id=86, 1157.61053pt x 686.99518pt>
+File: D=1_stab_1.png Graphic file (type png)
+<use D=1_stab_1.png>
+Package pdftex.def Info: D=1_stab_1.png  used on input line 654.
+(pdftex.def)             Requested size: 155.24895pt x 92.13234pt.
+<D=1_stab_2.png, id=87, 1117.17375pt x 699.04018pt>
+File: D=1_stab_2.png Graphic file (type png)
+<use D=1_stab_2.png>
+Package pdftex.def Info: D=1_stab_2.png  used on input line 659.
+(pdftex.def)             Requested size: 155.24895pt x 97.13963pt.
+
+[7 <./D=0.01_stab_5.png> <./D=0.01_stab_6.png> <./D=0.1_stab_1.png> <./D=0.1_st
+ab_2.png> <./D=1_stab_1.png> <./D=1_stab_2.png>] (main.aux)
+ ***********
+LaTeX2e <2025-11-01>
+L3 programming layer <2025-12-24>
+ ***********
+
+
+LaTeX Warning: There were undefined references.
+
+ ) 
+Here is how much of TeX's memory you used:
+ 5132 strings out of 467871
+ 84908 string characters out of 5418376
+ 486346 words of memory out of 5000000
+ 33962 multiletter control sequences out of 15000+600000
+ 637754 words of font info for 77 fonts, out of 8000000 for 9000
+ 1141 hyphenation exceptions out of 8191
+ 67i,10n,77p,500b,550s stack positions out of 10000i,1000n,20000p,200000b,200000s
+<C:/Users/adria/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/
+cmbx10.pfb><C:/Users/adria/AppData/Local/Programs/MiKTeX/fonts/type1/public/ams
+fonts/cm/cmbx12.pfb><C:/Users/adria/AppData/Local/Programs/MiKTeX/fonts/type1/p
+ublic/amsfonts/cm/cmex10.pfb><C:/Users/adria/AppData/Local/Programs/MiKTeX/font
+s/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/adria/AppData/Local/Programs/Mi
+KTeX/fonts/type1/public/amsfonts/cm/cmmi5.pfb><C:/Users/adria/AppData/Local/Pro
+grams/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi7.pfb><C:/Users/adria/AppData/L
+ocal/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi9.pfb><C:/Users/adria/A
+ppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmib10.pfb><C:/Use
+rs/adria/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb
+><C:/Users/adria/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/c
+mr5.pfb><C:/Users/adria/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfon
+ts/cm/cmr7.pfb><C:/Users/adria/AppData/Local/Programs/MiKTeX/fonts/type1/public
+/amsfonts/cm/cmr8.pfb><C:/Users/adria/AppData/Local/Programs/MiKTeX/fonts/type1
+/public/amsfonts/cm/cmr9.pfb><C:/Users/adria/AppData/Local/Programs/MiKTeX/font
+s/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/adria/AppData/Local/Programs/Mi
+KTeX/fonts/type1/public/amsfonts/cm/cmsy7.pfb><C:/Users/adria/AppData/Local/Pro
+grams/MiKTeX/fonts/type1/public/amsfonts/cm/cmti10.pfb><C:/Users/adria/AppData/
+Local/Programs/MiKTeX/fonts/type1/public/amsfonts/symbols/msbm10.pfb>
+Output written on main.pdf (7 pages, 9182982 bytes).
+PDF statistics:
+ 168 PDF objects out of 1000 (max. 8388607)
+ 0 named destinations out of 1000 (max. 500000)
+ 141 words of extra memory for PDF output out of 10000 (max. 10000000)
+

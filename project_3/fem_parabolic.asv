@@ -1,0 +1,71 @@
+clear all; close all; clc;
+
+format short e
+
+    % Define the 2D mesh and equation BC's and coefficients
+    meshdir = "mesh1";
+    [Nelem,Nodes,triang,coord,NDir,DirNod,DirVal,ureal,force]=input_data(meshdir);
+    T = 1;
+
+    % calculate element area and elemental coefficients of basis functions
+    % (b,c) (phi(x,y)=a+bx+cy)
+
+    [Aloc,Bloc,Cloc,Area]=localBasis(Nelem,triang,coord);
+
+    h_value = max(sqrt(2.*Area));
+
+    delta_t = h_value;
+    % set parameter theta
+    theta = 0.5;
+
+    % build stiffness matrix (without BCs)
+    stiffMat=stiffBuild(Nelem,Nodes,triang,Bloc,Cloc,Area);
+
+    %build mass matrix (without BCs)
+    massMat = massBuild(Nelem, Nodes, triang, Area);
+
+    time = 0;
+
+    N_max = 100; 
+    delta_t = T / N_max;
+
+    u_n = ureal(coord(:,1), coord(:,2), 0); 
+
+    for step = 1:N_max
+    
+    rhs0 = (massMat - (1 - theta) * delta_t * stiffMat) * u_n;
+    
+    rhs1 = (1 - theta) * forcing(Nelem, Nodes, triang, Area, coord, @(x,y) force(x,y,time)));
+    
+    time = time + delta_t;
+   
+
+    rhs = rhs1 + theta * (massMat * forcing(Nelem, Nodes, triang, Area, coord, @(x,y) force(x,y,time)));
+
+    sysMat = massMat + (theta * delta_t * stiffMat);
+    
+    rhs_sys = rhs0 + delta_t * rhs;
+    
+    % 7. Condizioni al contorno (ImposeBC)
+    [sysMat, rhs_sys] = imposeBC(Nelem, Nodes, triang, coord, NDir, DirNod, DirVal, sysMat, rhs_sys);
+    
+    % 8. Risoluzione
+    u_next = sysMat \ rhs_sys;
+    
+    % Aggiornamento
+    u_n = u_next;
+    end
+
+    ur=ureal(coord(:,1),coord(:,2),T);
+    
+    subplot(1,2,1);
+    trisurf(triang, coord(:,1), coord(:,2), ur);
+    colormap('winter')
+    title('Exact solution');
+
+    subplot(1,2,2);
+    trisurf(triang, coord(:,1), coord(:,2), u_n);
+    colormap('winter')
+    zlim([-inf, 1])
+    title('Approximate solution');
+  

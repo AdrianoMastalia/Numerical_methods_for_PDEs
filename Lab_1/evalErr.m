@@ -15,6 +15,7 @@ function [err] = evalErr(Nelem, xcoord, elem, uh, ureal)
         % calculation of the error with the trapezoidal method
         % Observe that uh is a vector containing in the node_i-th position 
         % the value of the approximated solution at the i-th node.
+        
         err_1 = (ureal(x1) - uh(node_1))^2;
         err_2 = (ureal(x2) - uh(node_2))^2;
         sum_err = sum_err + (h / 2) * (err_1 + err_2);
